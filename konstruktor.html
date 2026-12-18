@@ -68,6 +68,12 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--em);outline-offset:
 h2{font-size:20px;line-height:1.2;margin:0 0 10px;font-weight:700}
 h3{font-size:14px;margin:14px 0 6px;font-weight:700;color:var(--mut)}
 .hint{font-size:14px;color:var(--mut);margin:0}
+.dirs{flex-wrap:wrap;margin:0 0 8px;width:fit-content;max-width:100%}.dirs button{min-height:44px;flex:1 0 auto;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.own{display:flex;align-items:center;gap:8px;margin:8px 0}
+.cards.lens{grid-template-columns:repeat(3,1fr)}.cards.lens .card{padding:12px 6px;text-align:center}.cards.lens .card svg,.cards.lens .card span{display:none}
+input.len{width:96px;min-height:44px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;font-weight:600;padding:0 10px}
+.own .go{min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:10px;background:var(--ink);color:var(--bg);font-weight:700;cursor:pointer}
+#act .unit{font-size:14px;color:var(--mut);margin-left:-4px}#pal h3+.seg+.cards+.own+.hint{margin-bottom:4px}
 #sheet{padding:16px}
 .shead{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
 #close{display:none;flex:none;min-width:44px;min-height:44px;border:2px solid var(--line);border-radius:10px;background:transparent;font-weight:700;cursor:pointer}
@@ -97,9 +103,9 @@ footer{padding:8px 16px 28px;font-size:13px;color:var(--mut);max-width:96ch}
 </head>
 <body data-mode="build">
 <header class="band">
-<div class="brand"><span>HOMEBASE · S-PRESS · 316L press fitinglar</span><nav aria-label="Bo'limlar"><a href="index.html">Katalog</a><a href="uzellar.html">Uzellar</a><a href="konstruktor.html" aria-current="page">Konstruktor</a></nav></div>
+<div class="brand"><span>HOMEBASE · S-PRESS · 316L press fitinglar</span><nav aria-label="Bo'limlar"><a href="index.html">Uzellar</a><a href="konstruktor.html" aria-current="page">Konstruktor</a><a href="katalog.html">Katalog</a></nav></div>
 <div class="top"><h1>Konstruktor: uzelni o'zingiz yig'ing</h1><div class="seg" role="group" aria-label="O'lcham"><button id="s28" type="button">d28</button><button id="s35" type="button">d35</button></div></div>
-<p>Fitinglarni ulang, birikmalarni klesh bilan siqing, keyin suv bering: tanalar shaffof bo'ladi, kranni yopsangiz o'sha tarmoqda oqim to'xtaydi.</p>
+<p>Schotchik, filtr, kran va troyniklarni ulang, quvurni xohlagan tomonga torting, birikmalarni klesh bilan siqing, keyin suv bering: tanalar shaffof bo'ladi, kranni yopsangiz o'sha tarmoqda oqim to'xtaydi.</p>
 </header>
 <div class="wrap">
 <section class="stage" aria-label="3D yig'ish maydoni">
@@ -120,14 +126,14 @@ footer{padding:8px 16px 28px;font-size:13px;color:var(--mut);max-width:96ch}
 <section class="how">
 <h2>Qanday ishlaydi</h2>
 <ol>
-<li><b>Yig'ish.</b> Bo'sh uchdagi ＋ ni bosing va detal tanlang. Б uch va quvur faqat press A uyaga kiradi, rezba — o'z o'lchamidagi rezbaga. Detalni bosib, uni 90° burish yoki o'chirish mumkin.</li>
+<li><b>Yig'ish.</b> Bo'sh uchdagi ＋ ni bosing. Quvur chizish uchun yo'nalishni (to'g'ri, yuqoriga, pastga, yon tomonga) va uzunlikni tanlang: otvod, mufta yoki rezbaga ulagich o'zi qo'yiladi. Yoki ro'yxatdan detal tanlang: schotchik, filtr, reduktor, kran, troynik. Б uch va quvur faqat press A uyaga kiradi, rezba — o'z o'lchamidagi rezbaga. Detalni bosib, uni 90° burish, quvur uzunligini o'zgartirish yoki o'chirish mumkin.</li>
 <li><b>Siqish.</b> Sariq belgini bossangiz, klesh shu birikmani siqadi: bo'rtiq va O-ring eziladi, olti burchakli iz qoladi.</li>
 <li><b>Suv.</b> Suv «Kirish» uchidan beriladi va ochiq uchlardan chiqadi. Kran ustidagi tugma uni ochadi yoki yopadi. Siqilmagan birikmadan suv tomchilaydi.</li>
 </ol>
 </section>
 </div>
 </div>
-<footer>Suv oqimi soddalashtirilgan chiziqli hisob: foizlar faqat oqim qayerga va qanday ulushda ketishini ko'rsatadi, gidravlik hisob o'rnini bosmaydi. «Sinov» belgili detallar hozircha faqat sinov uchun, buyurtma ro'yxatida yo'q. Yig'gan uzelingiz shu qurilmada saqlanadi.</footer>
+<footer>Suv oqimi soddalashtirilgan chiziqli hisob: foizlar faqat oqim qayerga va qanday ulushda ketishini ko'rsatadi, gidravlik hisob o'rnini bosmaydi. «Sinov» belgili detallar hozircha faqat sinov uchun, buyurtma ro'yxatida yo'q. Otvod, mufta va rezbaga ulagichlar — oddiy standart press fitinglar, HOMEBASE yangi artikullari emas. Schotchik, filtr va boshqa armatura Revit uzelidagi BIM modellardan olingan. Yig'gan uzelingiz shu qurilmada saqlanadi.</footer>
 <script src="konstruktor.js" onerror="document.getElementById('msg').textContent='3D dastur yuklanmadi. Internetni tekshirib, sahifani yangilang.';document.getElementById('bar').hidden=true"></script>
 </body>
 </html>
