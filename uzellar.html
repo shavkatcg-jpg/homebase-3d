@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%238dc63f%27/%3E%3Cpath d=%27M5 12h22v8h-7v7h-8v-7H5z%27/%3E%3C/svg%3E">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ХВС uzeli: rezbali va press — 3D va smeta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141517);--ink:light-dark(#0b0b0b,#eceef0);--em:#8dc63f;
+--pk:light-dark(#eef0f1,#1f2225);--stage:light-dark(#ffffff,#d3d6da);--line:light-dark(#0b0b0b,#3a3e43);--mut:light-dark(#555a60,#a7adb3);--soft:light-dark(#d9dcdf,#34383d);--good:light-dark(#2f6b12,#a5dc5e)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,system-ui,sans-serif;overflow-x:clip}
+button,a,input,select{font:inherit;color:inherit}
+.band{background:var(--em);color:#0b0b0b;padding:10px 16px 12px}
+.brand{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;font-size:13px;font-weight:600}
+nav{display:flex;gap:4px}
+nav a{padding:5px 10px;border:2px solid #0b0b0b;border-radius:9px;text-decoration:none;font-weight:700;line-height:1.2}
+nav a[aria-current=page]{background:#0b0b0b;color:#fff}
+.band h1{margin:6px 0 0;font-size:clamp(26px,6.6vw,42px);line-height:1.08;font-weight:700;text-wrap:balance}
+.top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.band p{margin:6px 0 0;font-size:15px;line-height:1.35;font-weight:600;max-width:62ch}
+.seg{display:flex;border:2px solid var(--line);border-radius:10px;overflow:hidden;flex:none}
+.seg button{border:0;background:transparent;min-height:40px;padding:0 13px;font-weight:700;cursor:pointer}
+.band .seg{border-color:#0b0b0b}.band .seg button[aria-pressed=true]{background:#0b0b0b;color:#fff}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr)}
+.stage{background:var(--bg);border-bottom:2px solid var(--line);padding-bottom:12px}
+#view{position:relative;height:56vh;height:56svh;min-height:320px;background:var(--stage);overflow:hidden;color:#0b0b0b;touch-action:none}
+#view canvas{display:block;outline:0}
+#bar{position:absolute;left:0;top:0;height:4px;width:100%;background:linear-gradient(90deg,transparent,var(--em),transparent);background-size:50% 100%;background-repeat:no-repeat;animation:ld 1s linear infinite}
+@keyframes ld{from{background-position:-100% 0}to{background-position:200% 0}}
+#tip{position:absolute;left:10px;top:10px;max-width:calc(100% - 20px);width:fit-content;background:#ffffffeb;border:2px solid #0b0b0b;border-radius:10px;padding:6px 10px;font-size:14px;line-height:1.3;font-weight:600;pointer-events:none}
+#tip small{display:block;font-weight:500;color:#444}
+#msg{position:absolute;inset:auto 16px 40%;text-align:center;font-weight:600;pointer-events:none}
+#lbls{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#lbls button{position:absolute;left:0;top:0;pointer-events:auto;white-space:nowrap;background:#fff;border:2px solid #0b0b0b;border-radius:9px;padding:3px 9px;font-size:13px;font-weight:700;cursor:pointer;translate:-50% -100%}
+#lbls button[aria-pressed=true]{background:var(--em)}
+.tools{position:absolute;right:8px;bottom:8px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100% - 16px)}
+.tools button{background:#ffffffe6;color:#0b0b0b;border:2px solid #0b0b0b;min-width:44px;min-height:44px;padding:0 10px;border-radius:10px;font-weight:600;cursor:pointer}
+.tools button[aria-pressed=true]{background:#0b0b0b;color:#fff}
+.tools svg{display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#tabs,#chips{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px 0}
+#tabs button{flex:1 1 130px;min-height:52px;padding:5px 12px;border:2px solid var(--line);background:transparent;border-radius:10px;font-weight:700;cursor:pointer;text-align:left;line-height:1.2}
+#tabs button small{display:block;font-weight:500;font-size:12px;color:var(--mut)}
+#tabs button[aria-pressed=true]{background:var(--em);color:#0b0b0b;border-color:#0b0b0b}
+#tabs button[aria-pressed=true] small{color:#1c2b0a}
+#chips{align-items:center}
+#chips span{font-size:13px;font-weight:600;color:var(--mut)}
+#chips button{min-height:36px;padding:0 11px;border:2px solid var(--soft);background:transparent;border-radius:18px;font-size:14px;font-weight:600;cursor:pointer}
+#chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--em);outline-offset:2px}
+.side{display:grid;align-content:start}
+.info{background:var(--pk);padding:16px}
+h2{font-size:20px;line-height:1.2;margin:0 0 10px;font-weight:700}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:8px;margin:0}
+.tiles div{background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:8px 10px}
+.tiles dt{font-size:13px;font-weight:600;color:var(--mut);line-height:1.25}
+.tiles dd{margin:2px 0 0;font-size:26px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.tiles dd small{font-size:13px;font-weight:700;margin-left:4px;white-space:nowrap}
+.tiles dd small.dn{color:var(--good)}
+.tiles .wide{grid-column:1/-1}.tiles .wide dd{font-size:19px}
+.lead{margin:0 0 12px;font-size:15px;max-width:64ch}
+.cmp{padding:16px 16px 6px}
+.scroll{overflow-x:auto;margin:0 -16px;padding:0 16px}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+.cmp table{min-width:390px}
+.cmp th,.cmp td{padding:5px 5px;text-align:left;vertical-align:middle;border-bottom:1px solid var(--soft)}
+.cmp thead th{font-size:13px;border-bottom:2px solid var(--line);white-space:nowrap}
+.cmp thead th[aria-current=true]{background:var(--em);color:#0b0b0b}
+.cmp tbody th{font-weight:600;line-height:1.25}
+.cmp td{width:17%}
+.cmp td b{display:block;font-size:15px}
+.cmp td i{display:block;height:6px;border-radius:3px;background:var(--ink);opacity:.8;min-width:2px}
+.cmp td.best b{color:var(--good)}.cmp td.best i{background:var(--good);opacity:1}
+.cmp .txt td{font-size:13px;white-space:nowrap}
+.smeta{padding:16px 16px 8px}
+.shead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px}
+.shead h2{margin:0}
+.shead div{display:flex;gap:6px;align-items:center}
+.shead select,.shead button{min-height:40px;border:2px solid var(--line);border-radius:10px;background:transparent;padding:0 10px;font-weight:600;cursor:pointer}
+.bom{display:grid;grid-template-columns:minmax(0,1fr) auto 96px 96px;gap:0 8px;font-size:14px;font-variant-numeric:tabular-nums}
+.bom>*{padding:5px 0;border-bottom:1px solid var(--soft);align-self:stretch;display:flex;align-items:center}
+.bom .gh{grid-column:1/-1;font-weight:700;font-size:15px;padding-top:14px;border-bottom:2px solid var(--line);justify-content:space-between;gap:8px}
+.bom .gh button{border:2px solid var(--soft);background:transparent;border-radius:16px;min-height:30px;padding:0 10px;font-size:13px;font-weight:600;cursor:pointer}
+.bom .gh button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bom .nm{display:block;cursor:pointer;line-height:1.3;border-left:4px solid transparent;padding-left:8px;margin-left:-12px;background:none;border-top:0;border-right:0;text-align:left;font-weight:600}
+.bom .nm small{display:block;font-weight:500;color:var(--mut)}
+.bom .nm a{font-size:12px;font-weight:700;margin-left:6px}
+.bom .nm.pk{border-left-color:var(--ink)}
+.bom .nm[aria-pressed=true]{border-left-color:var(--em);background:color-mix(in srgb,var(--em) 22%,transparent)}
+.bom .q{justify-content:flex-end;white-space:nowrap;font-weight:700}
+.bom input{width:100%;min-height:34px;border:2px solid var(--soft);border-radius:8px;background:var(--bg);padding:0 6px;text-align:right}
+.bom .s{justify-content:flex-end;white-space:nowrap}
+.bom .hd{font-size:12px;font-weight:700;color:var(--mut);border-bottom:2px solid var(--line);padding-bottom:3px}
+.bom .tot{font-weight:700;font-size:16px;border-bottom:0;padding-top:10px}
+.bom .tot.l{grid-column:1/4}
+.hint{font-size:13px;color:var(--mut);margin:8px 0 0}
+footer{padding:8px 16px 28px;font-size:13px;color:var(--mut);max-width:96ch}
+@media(max-width:560px){.bom{grid-template-columns:minmax(0,1fr) auto 84px}.bom .s:not(.tot),.bom .hd.s{display:none}.bom .tot.l{grid-column:1/3}}
+@media(min-width:1000px){.wrap{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
+.stage{position:sticky;top:0;align-self:start;border-bottom:0;border-right:2px solid var(--line);min-height:100vh}
+#view{height:max(400px,calc(100vh - 150px))}#tabs button{flex:1 1 0}}
+@media(prefers-reduced-motion:reduce){#bar{animation:none;background:var(--em)}}
+</style>
+</head>
+<body>
+<header class="band">
+<div class="brand"><span>HOMEBASE · S-PRESS · 316L press fitinglar</span><nav aria-label="Bo'limlar"><a href="index.html">Katalog</a><a href="uzellar.html" aria-current="page">Uzellar</a><a href="konstruktor.html">Konstruktor</a></nav></div>
+<div class="top"><h1>Bitta ХВС uzeli — to'rt xil yig'ish</h1><div class="seg" role="group" aria-label="Magistral o'lchami"><button id="d25" type="button">DN25</button><button id="d32" type="button">DN32</button></div></div>
+<p>Chapda oddiy rezbali fitinglar bilan yig'ilgan uzel, yonida HOMEBASE press fitinglari bilan uch variant. Har birining smetasi, birikmalari va o'lchamlarini solishtiring.</p>
+</header>
+<div class="wrap">
+<section class="stage" aria-label="Uzelning 3D modeli">
+<div id="view"><div id="lbls"></div><div id="bar"></div><div id="tip" hidden></div><div id="msg" role="alert"></div>
+<div class="tools"><button id="all" type="button" aria-pressed="false">4 tasi yonma-yon</button><button id="eq" type="button" aria-pressed="true">Jihozlar</button>
+<button id="spin" type="button" aria-pressed="false" aria-label="Aylantirish" title="Aylantirish"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9M18 2v4.6h-4.6"/></svg></button>
+<button id="home" type="button" aria-label="Markazga qaytarish" title="Markazga qaytarish"><svg viewBox="0 0 24 24"><path d="M3 8V3h5M16 3h5v5M21 16v5h-5M8 21H3v-5"/></svg></button></div></div>
+<div id="tabs" role="group" aria-label="Uzel varianti"></div>
+<div id="chips" role="group" aria-label="3D da ajratib ko'rsatish"></div>
+</section>
+<div class="side">
+<section class="info" aria-live="polite">
+<h2 id="ntitle"></h2>
+<p class="lead" id="nlead"></p>
+<dl class="tiles" id="tiles"></dl>
+</section>
+<section class="cmp">
+<h2 id="ctitle">Solishtirish</h2>
+<div class="scroll"><table id="cmp"></table></div>
+<p class="hint">Yashil — qatordagi eng kam qiymat. Ustun sarlavhasini bossangiz, o'sha uzel ochiladi.</p>
+</section>
+<section class="smeta">
+<div class="shead"><h2 id="stitle">Smeta</h2><div><select id="cur" aria-label="Valyuta"><option value="so'm">so'm</option><option value="$">$</option><option value="¥">¥</option></select><button id="csv" type="button">Excel (CSV)</button></div></div>
+<p class="hint" style="margin:0 0 4px">Qatorni bossangiz, shu detal 3D da ajralib ko'rinadi. Narxni o'zingiz kiritasiz: u faqat shu qurilmada saqlanadi va to'rtala uzelga bir xil qo'llanadi.</p>
+<div class="bom" id="bom"></div>
+<p class="hint" id="nopr"></p>
+</section>
+</div>
+</div>
+<footer>Uzellar Revit modelidan (245-loyiha, sinov fayli) olingan: har bir element, uning tipi va ulanishlari modeldagi kabi. Birikmalar soni ulagichlar bo'yicha sanalgan; press — quvur yoki Б uch press-rastrubga siqiladigan joylar, rezbali — rezba, sgon va nakidnoy gaykali joylar. Jihoz va armatura shakllari ishlab chiqaruvchilarning BIM modellaridan, ular faqat ko'rgazma uchun.</footer>
+<script src="uzellar.js" onerror="document.getElementById('msg').textContent='3D dastur yuklanmadi. Internetni tekshirib, sahifani yangilang.';document.getElementById('bar').hidden=true"></script>
+</body>
+</html>
